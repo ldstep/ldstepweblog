@@ -10,4 +10,4 @@ The domain is registered through [Hover](https://hover.com/).
 
 When adding new posts, changing the design, or adding new features, that is done in [BBEdit](https://www.barebones.com/products/bbedit/).
 
-New posts are written in Markdown in [iA Writer](https://ia.net/writer).
+New posts are written in Markdown in [Bear](https://bear.app).
