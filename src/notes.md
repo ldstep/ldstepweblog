@@ -13,6 +13,14 @@ eleventyNavigation:
 
 ---
 
+December 1, 2026, at 3:01:53 PM
+
+The best apps are the apps you know best. For me, one of those apps is Drafts. It was one of the first apps I installed on my iPhone, years before it was available on the Mac.
+
+I know it inside and out. I've built up a collection of actions that automate the way I work with text. I capture something, work with it, and send it wherever it needs to go.
+
+---
+
 November 24, 2026, at 11:57:37 AM
 
 [Hello, Bear Web!](https://blog.bear.app/2026/11/hello-bear-web/)
