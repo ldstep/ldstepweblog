@@ -26,15 +26,15 @@ Across Mac, iPhone, and iPad I use:
 
 - Mail: Gmail through the built-in Mail app
 - Calendar: Calendar
-- Notes: Bear
+- Notes: Apple Notes
 - To-do: Reminders with GoodTask
 - Read it later: Goodlinks
-- Journal: Bear or Day One
+- Journal: Apple Notes or Day One
 - Cloud storage: iCloud
 - RSS service: Feedbin
 - RSS reader: Reeder
 - Password manager: Bitwarden
-- Text: Bear
+- Text: iA Writer
 
 **Where They Differ**
 
