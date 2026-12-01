@@ -34,7 +34,7 @@ Across Mac, iPhone, and iPad I use:
 - RSS service: Feedbin
 - RSS reader: Reeder
 - Password manager: Bitwarden
-- Text: iA Writer
+- Text: Drafts
 
 **Where They Differ**
 
