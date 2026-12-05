@@ -13,6 +13,14 @@ eleventyNavigation:
 
 ---
 
+December 5, 2026, at 9:46:24 AM
+
+For a very long time, I've used Things as my task manager. Several weeks ago, I decided to switch to Apple's built-in apps instead of third-party apps because of their integration with Siri AI. Since then, I've been using Reminders as my task manager.
+
+Recently, I've been using GoodTask with Reminders. I own the iOS app and have been using the Mac trial version. Now that the 14-day trial has expired, I'd need to purchase the app to keep using GoodTask on my MacBook Pro. There's a lot I like about GoodTask, but I really don't want to spend $40 on the Mac app, so for now, I'm going to stick with Reminders on all my devices.
+
+---
+
 December 1, 2026, at 3:01:53 PM
 
 The best apps are the apps you know best. For me, one of those apps is Drafts. It was one of the first apps I installed on my iPhone, years before it was available on the Mac.
