@@ -24,17 +24,17 @@ Yes, the Series 4 Apple Watch is old and beat to shit, but it still works and do
 
 Across Mac, iPhone, and iPad I use:
 
-- Mail: Gmail through the built-in Mail app
+- Mail: Gmail
 - Calendar: Calendar
-- Notes: Apple Notes
-- To-do: Reminders with GoodTask
+- Notes: Bear
+- To-do: Reminders
 - Read it later: Goodlinks
-- Journal: Apple Notes or Day One
+- Journal: Bear or Day One
 - Cloud storage: iCloud
 - RSS service: Feedbin
 - RSS reader: Reeder
 - Password manager: Bitwarden
-- Text: Drafts
+- Text: Bear
 
 **Where They Differ**
 
