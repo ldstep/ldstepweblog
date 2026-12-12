@@ -238,3 +238,19 @@ ul.blog-posts li a:visited {
 h1 a {
     color: var(--heading-color) !important;
 }
+pre {
+    padding: 15px;
+    background-color: var(--code-background-color);
+    border-radius: 3px;
+    margin-block: 1em;
+    overflow-x: auto;
+    tab-size: 2;
+    line-height: 1.5;
+    font-size: 0.9em;
+}
+
+pre code {
+    padding: 0;
+    background: none;
+    border-radius: 0;
+}
