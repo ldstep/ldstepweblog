@@ -16,17 +16,20 @@
         </image>
 
         <item>
-            <title>December 5, 2026, at 9:46:24 AM</title>
+            <title>December 17, 2026, at 9:19:46 AM</title>
             <link>https://ldstephens.net/notes/</link>
-            <guid isPermaLink="false">https://ldstephens.net/notes/#2026-12-05T09:48:17</guid>
+            <guid isPermaLink="false">https://ldstephens.net/notes/#2026-12-17T09:21:37</guid>
             <description>
             <![CDATA[
-            <p>For a very long time, I've used Things as my task manager. Several weeks ago, I decided to switch to Apple's built-in apps instead of third-party apps because of their integration with Siri AI. Since then, I've been using Reminders as my task manager.</p>
-
-			<p>Recently, I've been using GoodTask with Reminders. I own the iOS app and have been using the Mac trial version. Now that the 14-day trial has expired, I'd need to purchase the app to keep using GoodTask on my MacBook Pro. There's a lot I like about GoodTask, but I really don't want to spend $40 on the Mac app, so for now, I'm going to stick with Reminders on all my devices.</p>
+            <p>After the macOS 27.3 update, opening Firefox installed a new version, started a fresh profile, and moved my old one to <code>Desktop/Old Firefox Data</code>. Extensions and settings looked gone because they were in the old profile.</p>
+			<ul>
+			<li>Fix: Found the old profile (<code>lyx93664.default-release</code>) inside that Desktop folder, copied it to <code>~/Library/Application Support/Firefox/Profiles/</code>, and registered it in <code>about:profiles</code> as the default profile (&quot;Main&quot;). Everything came back.</li>
+			<li>Cleanup: Removed the extra empty profiles I'd created while troubleshooting. Only &quot;Main&quot; remains.</li>
+			<li>To do: Keep the Desktop &quot;Old Firefox Data&quot; folder for about a week as a backup, then delete it.</li>
+			</ul>
             ]]>
              </description>
-            <pubDate>Sat, 05 Dec 2026 09:48:54 -0500</pubDate>
+            <pubDate>Thu, 17 Dec 2026 09:23:15 -0500</pubDate>
         </item>
     </channel>
 </rss>

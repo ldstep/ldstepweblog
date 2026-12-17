@@ -13,6 +13,16 @@ eleventyNavigation:
 
 ---
 
+December 17, 2026, at 9:19:46 AM
+
+After the macOS 27.3 update, opening Firefox installed a new version, started a fresh profile, and moved my old one to `Desktop/Old Firefox Data`. Extensions and settings looked gone because they were in the old profile.
+
+- Fix: Found the old profile (`lyx93664.default-release`) inside that Desktop folder, copied it to `~/Library/Application Support/Firefox/Profiles/`, and registered it in `about:profiles` as the default profile ("Main"). Everything came back.
+- Cleanup: Removed the extra empty profiles I'd created while troubleshooting. Only "Main" remains.
+- To do: Keep the Desktop "Old Firefox Data" folder for about a week as a backup, then delete it.
+
+---
+
 December 5, 2026, at 9:46:24 AM
 
 For a very long time, I've used Things as my task manager. Several weeks ago, I decided to switch to Apple's built-in apps instead of third-party apps because of their integration with Siri AI. Since then, I've been using Reminders as my task manager.
