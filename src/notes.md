@@ -13,6 +13,14 @@ eleventyNavigation:
 
 ---
 
+December 26, 2026, at 10:24:53 AM
+
+I use Alfred for search. I wanted to be able to look for notes in Apple Notes, tasks in Things, and documents in DEVONthink without opening each app and then clicking in its search box.
+
+The ones in the Alfred Gallery were more complicated than I needed. They did a lot more than just search, and all I wanted was a quick way to find something in the app. So I created my own with a few Python scripts. All they do is search the contents of the specific app.
+
+---
+
 December 17, 2026, at 9:19:46 AM
 
 After the macOS 27.3 update, opening Firefox installed a new version, started a fresh profile, and moved my old one to `Desktop/Old Firefox Data`. Extensions and settings looked gone because they were in the old profile.
