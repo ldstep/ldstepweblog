@@ -26,19 +26,19 @@ Across Mac, iPhone, and iPad I use:
 
 - Mail: Gmail / Mail
 - Calendar: Fantastical
-- Notes: Apple Notes / Devonthink
+- Notes: Bear
 - To-do: Things 3
 - Read it later: Goodlinks
-- Journal: Apple Notes or Day One
+- Journal: Bear or Day One
 - Cloud storage: iCloud
 - RSS service: Feedbin
 - RSS reader: Reeder
 - Password manager: Bitwarden
-- Text: iA Writer
+- Text: Bear / iA Writer
 
 **Where They Differ**
 
 - Browser: Safari and Firefox on the Mac, Safari on iOS
 - Messages: Messages on iOS
-- Mac-only tools: GitHub, BBEdit, Alfred, TunnelBear, and a heavy set of utilities (Hazel, Keyboard Maestro, PopClip, Yoink, DropZone, App Cleaner, Witch, ScreenFloat, HoudahSpot, and Moom)
+- Mac-only tools: Devonthink, GitHub, BBEdit, Alfred, TunnelBear, and a heavy set of utilities (Hazel, Keyboard Maestro, PopClip, Yoink, DropZone, App Cleaner, Witch, ScreenFloat, HoudahSpot, and Moom)
 - iOS-only tools: Carrot Weather, Fitness, and FoodNoms
